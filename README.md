@@ -4,6 +4,12 @@
 **College:** Bosscoder School of Technology  
 **Subject:** Programming for Web Development - I Laboratory
 
+## Live Personal Portfolio
+
+[Open my portfolio website](https://ayush-singhhh05.github.io/Web-Development-Lab/)
+
+The main website uses HTML, CSS and JavaScript with an animated Silver Smoke theme, responsive navigation, light/dark mode, project details and a client-side contact form. It also includes my education, skills, kabaddi participation and certifications. The contact form validates input but does not send messages; the email link opens an email app.
+
 ## About
 This repository contains my 13 lab practicals on terminal basics, Git, GitHub, semantic HTML, CSS positioning, Flexbox and CSS Grid. Each practical has its own folder and README.
 
@@ -34,4 +40,18 @@ This repository contains my 13 lab practicals on terminal basics, Git, GitHub, s
 Visual Studio Code, Terminal, Git, GitHub, HTML, CSS and a browser.
 
 ## Notes
-JavaScript is not part of the listed P01–P13 lab topics. The original lab sheet provides topic names, not fixed page designs.
+JavaScript is used in the main personal portfolio, separately from the P01–P13 lab exercises.
+
+## Browser previews
+
+- [P05 — Open practical](https://ayush-singhhh05.github.io/Web-Development-Lab/P05/)
+- [P06 — Open practical](https://ayush-singhhh05.github.io/Web-Development-Lab/P06/)
+- [P07 — Open practical](https://ayush-singhhh05.github.io/Web-Development-Lab/P07/)
+- [P08 — Open practical](https://ayush-singhhh05.github.io/Web-Development-Lab/P08/)
+- [P09 — Open practical](https://ayush-singhhh05.github.io/Web-Development-Lab/P09/)
+- [P10 — Open practical](https://ayush-singhhh05.github.io/Web-Development-Lab/P10/)
+- [P11 — Open practical](https://ayush-singhhh05.github.io/Web-Development-Lab/P11/)
+- [P12 — Open practical](https://ayush-singhhh05.github.io/Web-Development-Lab/P12/)
+- [P13 — Open practical](https://ayush-singhhh05.github.io/Web-Development-Lab/P13/)
+
+For P01–P04, see the individual README files, [merged P03 pull request](https://github.com/ayush-singhhh05/Web-Development-Lab/pull/1) and [v1.0 version tag](https://github.com/ayush-singhhh05/Web-Development-Lab/tree/v1.0).
