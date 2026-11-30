@@ -16,7 +16,7 @@
   &nbsp;·&nbsp; <a href="#project-showcase">Project Showcase</a>
 </p>
 
-<p align="center"><img src="assets/readme-motion.svg" alt="Learn. Build. Improve." width="600"></p>
+<p align="center"><img src="assets/readme-motion.svg" alt="From code to creation — animated editor and browser preview" width="760"></p>
 
 <p align="center"><sub>13 lab practicals · 9 browser demos · 4 featured previews</sub></p>
 
