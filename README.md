@@ -1,4 +1,11 @@
 <h1 align="center">WEB DEVELOPMENT LAB</h1>
+
+## [🌐 Open Portfolio — Live Website](https://ayush-singhhh05.github.io/Web-Development-Lab/)
+
+**[Click here to open the portfolio on any device](https://ayush-singhhh05.github.io/Web-Development-Lab/)**
+
+Public link: https://ayush-singhhh05.github.io/Web-Development-Lab/
+
 <p align="center"><strong>Programming for Web Development – I Laboratory</strong></p>
 <p align="center">Ayush Kumar · Bosscoder School of Technology</p>
 
