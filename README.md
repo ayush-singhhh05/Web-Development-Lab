@@ -1,42 +1,30 @@
-<h1 align="center">WEB DEVELOPMENT LAB</h1>
-
-## [🌐 Open Portfolio — Live Website](https://ayush-singhhh05.github.io/Web-Development-Lab/)
-
-**[Click here to open the portfolio on any device](https://ayush-singhhh05.github.io/Web-Development-Lab/)**
-
-Public link: https://ayush-singhhh05.github.io/Web-Development-Lab/
-
-<p align="center"><strong>Programming for Web Development – I Laboratory</strong></p>
-<p align="center">Ayush Kumar · Bosscoder School of Technology</p>
+<h1 align="center">Web Development Lab</h1>
+<p align="center">Programming for Web Development – I Laboratory<br><strong>Ayush Kumar</strong> · Bosscoder School of Technology</p>
 
 <p align="center">
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white">
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black">
   <img alt="Git" src="https://img.shields.io/badge/Git-24292F?style=flat-square&amp;logo=git&amp;logoColor=white">
-  <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square">
-  <img alt="13 lab practicals" src="https://img.shields.io/badge/Practicals-13-8B5CF6?style=flat-square">
 </p>
 
 <p align="center">
-  <a href="https://ayush-singhhh05.github.io/Web-Development-Lab/"><strong>Open Live Portfolio (Any Device)</strong></a> ·
-  <a href="#practical-list"><strong>Explore Practicals</strong></a> ·
-  <a href="#project-showcase"><strong>Project Showcase</strong></a>
+  <a href="https://ayush-singhhh05.github.io/Web-Development-Lab/"><img alt="Open Portfolio" src="https://img.shields.io/badge/OPEN_PORTFOLIO-238636?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white"></a>
+  <br>
+  <a href="https://ayush-singhhh05.github.io/Web-Development-Lab/"><strong>Open Portfolio ↗</strong></a>
+  &nbsp;·&nbsp; <a href="#practical-list">Lab Practicals</a>
+  &nbsp;·&nbsp; <a href="#project-showcase">Project Showcase</a>
 </p>
+
+<p align="center"><sub>13 lab practicals · 9 browser demos · 4 featured previews</sub></p>
 
 ---
 
-## Open the portfolio online
-
-**[Launch the public portfolio website →](https://ayush-singhhh05.github.io/Web-Development-Lab/)**
-
-Use this link on any laptop, phone or tablet with internet access. No installation, terminal or local server is required. Share this public URL, not a localhost address.
-
 ## Overview
 
-This repository documents my college laboratory work, from basic terminal navigation and version control to semantic HTML, responsive layouts and advanced CSS Grid. Each of the 13 practicals has its own folder and README.
+A collection of 13 college lab practicals covering terminal commands, Git and GitHub, semantic HTML, responsive Flexbox and CSS Grid. Each practical includes its own documentation and source files.
 
-The root website is my personal portfolio, built using HTML, CSS and JavaScript with a Silver Smoke theme, responsive navigation, light/dark mode and interactive project details.
+The root website is my personal portfolio, with a Silver Smoke theme, responsive navigation, light/dark mode and interactive project details. The public portfolio above requires no installation.
 
 ## Project Showcase
 
@@ -125,7 +113,7 @@ cd Web-Development-Lab
 python3 -m http.server 8000
 ```
 
-After starting the server on your own computer, enter `http://127.0.0.1:8000/` in that computer's browser. This address is local only; it cannot be shared with other devices. For online viewing, use the public portfolio link above. For P01–P04, read the individual README files; for P05–P13, open the respective folder's index.html. Keep the HTML and CSS files together where provided.
+After starting the server, open `http://127.0.0.1:8000/` on your own computer. For sharing, use **Open Portfolio** at the top of this README. P01–P04 contain workflow documentation; P05–P13 contain browser-based exercises.
 
 The portfolio contact form validates input in the browser but does not send messages. Use the email link on the website to get in touch.
 
