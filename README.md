@@ -12,12 +12,18 @@
 </p>
 
 <p align="center">
-  <a href="https://ayush-singhhh05.github.io/Web-Development-Lab/"><strong>View Portfolio Website</strong></a> ·
+  <a href="https://ayush-singhhh05.github.io/Web-Development-Lab/"><strong>Open Live Portfolio (Any Device)</strong></a> ·
   <a href="#practical-list"><strong>Explore Practicals</strong></a> ·
   <a href="#project-showcase"><strong>Project Showcase</strong></a>
 </p>
 
 ---
+
+## Open the portfolio online
+
+**[Launch the public portfolio website →](https://ayush-singhhh05.github.io/Web-Development-Lab/)**
+
+Use this link on any laptop, phone or tablet with internet access. No installation, terminal or local server is required. Share this public URL, not a localhost address.
 
 ## Overview
 
@@ -104,7 +110,7 @@ Web-Development-Lab/
 └── README.md
 ```
 
-## Run locally
+## Optional: run locally for development
 
 ```bash
 git clone https://github.com/ayush-singhhh05/Web-Development-Lab.git
@@ -112,7 +118,7 @@ cd Web-Development-Lab
 python3 -m http.server 8000
 ```
 
-Open [localhost:8000](http://localhost:8000) for the portfolio. For P01–P04, read the individual README files; for P05–P13, open the respective folder's index.html. Keep the HTML and CSS files together where provided.
+After starting the server on your own computer, enter `http://127.0.0.1:8000/` in that computer's browser. This address is local only; it cannot be shared with other devices. For online viewing, use the public portfolio link above. For P01–P04, read the individual README files; for P05–P13, open the respective folder's index.html. Keep the HTML and CSS files together where provided.
 
 The portfolio contact form validates input in the browser but does not send messages. Use the email link on the website to get in touch.
 
