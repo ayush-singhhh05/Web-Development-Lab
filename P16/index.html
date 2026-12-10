@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>P16 — JavaScript String Functions</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5f7;color:#202333;font:1rem/1.6 system-ui,sans-serif}main{max-width:960px;margin:auto;padding:24px}a{color:#25459b}h1{line-height:1.2}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:16px;border-radius:8px}button,input{font:inherit;padding:8px} 
+</style></head><body><main><nav><a href="../README.md">Lab documentation</a> · <a href="../">Portfolio</a></nav><h1>P16 — JavaScript String Functions</h1><p><label>Name <input id="name" value="  ayush kumar  "></label></p><p><label>Email <input id="email" type="email" value="student@example.com"></label></p><button id="run">Run functions</button><pre id="out" aria-live="polite"></pre></main><script>function formatName(name){return name.trim().toLowerCase().split(/\s+/).filter(Boolean).map(w=>w[0].toUpperCase()+w.slice(1)).join(" ")}
+function createSlug(text){return text.trim().toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
+function truncate(text,max=25){return text.length<=max?text:max<=0?"":max<=3?".".repeat(max):text.slice(0,max-3)+"..."}
+function maskEmail(email){const parts=email.trim().split("@");if(parts.length!==2||!parts[0]||!parts[1])return "Invalid email";return `${parts[0].slice(0,1)}${"*".repeat(Math.max(1,parts[0].length-1))}@${parts[1]}`}
+function run(){const name=document.querySelector("#name").value;const email=document.querySelector("#email").value;document.querySelector("#out").textContent=[`Formatted: ${formatName(name)}`,`Slug: ${createSlug(name)}`,`Truncated: ${truncate(name,12)}`,`Masked email: ${maskEmail(email)}`].join("\n")}
+document.querySelector("#run").addEventListener("click",run);run();</script></body></html>

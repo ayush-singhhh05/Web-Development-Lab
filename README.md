@@ -18,13 +18,13 @@
 
 <p align="center"><img src="assets/code-to-creation-v2.svg" alt="From code to creation — animated editor and browser preview" width="760"></p>
 
-<p align="center"><sub>13 lab practicals · 9 browser demos · 4 featured previews</sub></p>
+<p align="center"><sub>17 lab practicals · 13 browser demos · 4 featured previews</sub></p>
 
 ---
 
 ## Overview
 
-A collection of 13 college lab practicals covering terminal commands, Git and GitHub, semantic HTML, responsive Flexbox and CSS Grid. Each practical includes its own documentation and source files.
+A collection of 17 college lab practicals covering terminal commands, Git and GitHub, semantic HTML, responsive Flexbox, CSS Grid, CSS animation and JavaScript. Each practical includes its own documentation and source files.
 
 The root website is my personal portfolio, with a Silver Smoke theme, responsive navigation, light/dark mode and interactive project details. The public portfolio above requires no installation.
 
@@ -79,6 +79,11 @@ Space exploration team project featured in my portfolio<br>
 | P12 | Advanced portfolio projects CSS Grid | [Files](P12/) | [Open](https://ayush-singhhh05.github.io/Web-Development-Lab/P12/) |
 | P13 | Choosing between Flexbox and Grid | [Files](P13/) | [Open](https://ayush-singhhh05.github.io/Web-Development-Lab/P13/) |
 
+| P14 | Responsive layout and Lighthouse | [Files](P14/) | [Open](https://ayush-singhhh05.github.io/Web-Development-Lab/P14/) |
+| P15 | Animated portfolio card | [Files](P15/) | [Open](https://ayush-singhhh05.github.io/Web-Development-Lab/P15/) |
+| P16 | JavaScript string functions | [Files](P16/) | [Open](https://ayush-singhhh05.github.io/Web-Development-Lab/P16/) |
+| P17 | Portfolio data array | [Files](P17/) | [Open](https://ayush-singhhh05.github.io/Web-Development-Lab/P17/) |
+
 ## Skills and concepts covered
 
 | Foundation | Front-end development |
@@ -88,7 +93,7 @@ Space exploration team project featured in my portfolio<br>
 | Branching and pull requests | Responsive Flexbox |
 | README documentation and version tags | CSS Grid and layout selection |
 
-JavaScript is used in the root personal portfolio, separately from the P01–P13 exercises.
+P14–P17 cover responsive audits, CSS animation and JavaScript string and array methods. The root personal portfolio remains separate.
 
 ## Repository structure
 
@@ -99,6 +104,7 @@ Web-Development-Lab/
 ├── P07/ – P08/     CSS styling and positioning
 ├── P09/ – P10/     Flexbox
 ├── P11/ – P13/     Grid and layout selection
+├── P14/ – P17/     Responsive design, animation and JavaScript
 ├── assets/         Portfolio and project screenshots
 ├── index.html      Personal portfolio
 ├── style.css
@@ -115,7 +121,7 @@ cd Web-Development-Lab
 python3 -m http.server 8000
 ```
 
-After starting the server, open `http://127.0.0.1:8000/` on your own computer. For sharing, use **Open Portfolio** at the top of this README. P01–P04 contain workflow documentation; P05–P13 contain browser-based exercises.
+After starting the server, open `http://127.0.0.1:8000/` on your own computer. For sharing, use **Open Portfolio** at the top of this README. P01–P04 contain workflow documentation; P05–P17 contain browser-based exercises.
 
 The portfolio contact form validates input in the browser but does not send messages. Use the email link on the website to get in touch.
 

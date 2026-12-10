@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>P17 — Portfolio Data Array</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5f7;color:#202333;font:1rem/1.6 system-ui,sans-serif}main{max-width:960px;margin:auto;padding:24px}a{color:#25459b}h1{line-height:1.2}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:16px;border-radius:8px}button,input{font:inherit;padding:8px} 
+</style></head><body><main><nav><a href="../README.md">Lab documentation</a> · <a href="../">Portfolio</a></nav><h1>P17 — Portfolio Data Array</h1><p>Demonstration of map, filter, reduce, for...of and the spread operator.</p><pre id="out"></pre></main><script>const projects=[{name:"AstroVerse",category:"Web",hours:12},{name:"Portfolio",category:"Web",hours:8},{name:"Java Lab",category:"Java",hours:5}];
+const before=JSON.stringify(projects);
+const names=projects.map(p=>p.name);
+const web=projects.filter(p=>p.category==="Web");
+const total=projects.reduce((sum,p)=>sum+p.hours,0);
+const expanded=[...projects.map(p=>({...p})),{name:"New Project",category:"Web",hours:4}];
+const lines=[];for(const p of projects){lines.push(`${p.name}: ${p.hours} hours`)}
+document.querySelector("#out").textContent=[...lines,"","Map: "+names.join(", "),"Filter: "+web.map(p=>p.name).join(", "),"Reduce: "+total+" hours","Spread length: "+expanded.length,"Original unchanged: "+(before===JSON.stringify(projects))].join("\n");</script></body></html>
