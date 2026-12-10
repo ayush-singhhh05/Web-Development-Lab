@@ -11,3 +11,7 @@ Initial Chrome Lighthouse mobile audit (10 December 2026): Performance 77, Acces
 ### Verified mobile retest — 10 December 2026
 
 User-provided Chrome Lighthouse screenshot of the deployed P14 page at 16:31:56 shows Performance 100/100, Accessibility 100/100, Best Practices 100/100 and SEO 100/100. Performance improved by 23 points, exceeding both the college minimum of 80 and the optimization target of 85. These are results of a single observed audit, not a guarantee of future scores.
+
+### Silver Smoke theme update
+
+The subsequent visual update matches the original personal portfolio palette and metallic panel styling using lightweight CSS gradients, without importing large smoke textures. The previously recorded 100/100 scores apply to the pre-theme audit; a fresh Lighthouse run is needed to verify the current version.
